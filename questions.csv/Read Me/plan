@@ -1,0 +1,12 @@
+THis is the note taking folder
+
+
+We downloaded file OTDB source from github. Figure out how to make the file be able to be used in our app and also how to get rid of the 20% instead of the spaces in all the files that we downlaoded
+(done)
+
+
+We are having trouble running the code because of something called pandas that we try to use in our code. Most of the basic code is done tho so well see.
+
+code works but only for typing in questions and the questions are all hard af. FInd another API to use on github for multiple choice( the one we found about actual quizbowl).  Also try to make a difficulty reader that says how hard a question is. Finally add a tool that gives right answer if they miss spell it a little. 
+
+maybe add a adapative feature to make questions easier if they keep missing

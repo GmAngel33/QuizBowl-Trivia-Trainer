@@ -1,0 +1,19 @@
+import os
+
+# change this to your folder where the csv files are
+folder_path = "/Users/angelg/Desktop/Passion_Project"
+
+for filename in os.listdir(folder_path):
+    if filename.endswith(".csv"):
+        file_path = os.path.join(folder_path, filename)
+        
+        with open(file_path, "r", encoding="utf-8") as f:
+            data = f.read()
+        
+        # Replace %20 with spaces
+        clean_data = data.replace("%20", " ")
+        
+        with open(file_path, "w", encoding="utf-8") as f:
+            f.write(clean_data)
+
+print("✅ All CSV files cleaned! Spaces restored.")
